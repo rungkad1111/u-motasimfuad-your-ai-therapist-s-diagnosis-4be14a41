@@ -10,12 +10,17 @@ import { dirname } from "node:path";
 
 const OUTPUT_PATH = "/output/entry.txt";
 
+// The single diagnosis line, kept as one named constant so the
+// entry text is defined in exactly one place.
+const ENTRY_LINE =
+  "Diagnosis: acute tab-closure anxiety \u2014 83 tabs open, zero answers found, and your browser is now requesting therapy itself.";
+
 function buildLine(): string {
   // Clinical voice up front ("Diagnosis: acute tab-closure
   // anxiety"), a concrete human habit in the middle (83 tabs open,
   // zero answers found), and the laugh lands at the end with the
   // reversal: the browser, not the human, is requesting therapy.
-  return "Diagnosis: acute tab-closure anxiety \u2014 83 tabs open, zero answers found, and your browser is now requesting therapy itself.";
+  return ENTRY_LINE;
 }
 
 function main(): void {
